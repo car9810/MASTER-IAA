@@ -1,3 +1,4 @@
+
 import os
 import json
 import base64
@@ -8,6 +9,10 @@ from datetime import datetime
 import boto3
 import streamlit as st
 from botocore.exceptions import ClientError
+from dotenv import load_dotenv
+
+load_dotenv()
+
 
 # =========================================================
 # CONFIGURACIÓN
