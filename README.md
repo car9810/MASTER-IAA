@@ -32,6 +32,18 @@ Time Series Forecasting.
 - **Version Control:** Git, GitHub
 
 
+## Featured Projects
+
+| Project | Description | Technologies | Link |
+|---|---|---|---|
+| GenAI Marketing Studio | Generative AI web application for image generation, content editing, version control and collaborative marketing workflows. | Streamlit, Amazon Bedrock, Claude, Stable Diffusion, SQLite | [View Project](./GENERATIVE%20AI/PRACTICA%203%20-%20GEN%20AI/) |
+| Explainable Machine Learning | Housing price prediction using Random Forest with global and local model interpretability. | Scikit-learn, SHAP, LIME, Pandas | [View Project](./MACHINE%20LEARNING/Practica%203%20Machine%20Learning.ipynb) |
+| BERT Question Answering | Fine-tuning a pre-trained BERT model for extractive question answering. | PyTorch, Hugging Face Transformers, BERT | [View Project](./NLP/Practica_3_NLP.ipynb) |
+| Energy Consumption Forecasting | Time series forecasting using LSTM neural networks and linear regression baselines. | PyTorch, Scikit-learn, Pandas, Plotly | [View Project](./TIME%20SERIES/Practica_3_Time_Series.ipynb) |
+| Movie Recommendation System | Collaborative filtering using matrix factorization, SVD and hyperparameter optimization. | Surprise, NumPy, Pandas | [View Project](./RECOMMENDATIONS%20SYSTEMS/practica_2_rs.py) |
+| Image Classification with Transfer Learning | Image classification using CNNs, pre-trained VGG16 models and fine-tuning techniques. | TensorFlow, Keras, VGG16 | [View Project](./DEEP%20LEARNING/Practica_3_Deep_Learning.ipynb) |
+
+
 ## Repository Contents
 
 The repository is organized into ten areas of study:
