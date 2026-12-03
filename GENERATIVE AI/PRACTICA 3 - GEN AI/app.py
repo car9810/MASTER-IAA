@@ -18,7 +18,7 @@ load_dotenv()
 # CONFIGURACIÓN
 # =========================================================
 
-AWS_REGION = os.getenv("AWS_REGION", "us-west-2")
+AWS_REGION = os.getenv("AWS_REGION", "us-east-1")
 
 CLAUDE_MODEL_ID = os.getenv(
     "CLAUDE_MODEL_ID",
