@@ -5,12 +5,24 @@ Este repositorio reúne las prácticas y ejercicios de programación desarrollad
 
 El objetivo es documentar mi aprendizaje y mostrar la aplicación práctica de diferentes técnicas de inteligencia artificial, análisis de datos y programación en Python.
 
+
 ## Tecnologías y herramientas
 
-- **Lenguaje principal:** Python
-- **Entorno de trabajo:** Jupyter Notebooks, VSC y archivos Python
-- **Control de versiones:** Git y GitHub
-- **Bibliotecas y frameworks:** Pendiente de completar
+- **Lenguajes de programación:** Python, SQL (SQLite)
+- **Análisis de datos:** Pandas, NumPy, SciPy
+- **Visualización de datos:** Matplotlib, Seaborn, Plotly
+- **Machine Learning:** Scikit-learn, MLxtend, Imbalanced-learn
+- **Deep Learning:** TensorFlow, Keras, PyTorch
+- **Inteligencia Artificial Explicable (XAI):** SHAP, LIME
+- **Visión artificial:** OpenCV, Scikit-image, Pillow, Torchvision
+- **Procesamiento del lenguaje natural:** NLTK, Gensim, Hugging Face Transformers, Sentence Transformers
+- **Sistemas de recomendación:** Surprise, TensorFlow Recommenders
+- **Series temporales:** Statsmodels
+- **IA generativa y servicios cloud:** Amazon Bedrock, Claude, Boto3
+- **Desarrollo de aplicaciones:** Streamlit
+- **Entornos de desarrollo:** Jupyter Notebook, Google Colab
+- **Control de versiones:** Git, GitHub
+
 
 ## Contenido del repositorio
 
