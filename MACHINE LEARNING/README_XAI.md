@@ -135,7 +135,7 @@ The interpretability analysis provides additional insight into the features driv
 ### 1. Install Dependencies
 
 ```bash
-pip install pandas numpy matplotlib seaborn scikit-learn lime shap jupyter
+pip install -r requirements_xai.txt
 ```
 
 ### 2. Prepare the Dataset
