@@ -199,7 +199,7 @@ However, hyperparameter selection was performed using the complete dataset, incl
 ### 1. Install Dependencies
 
 ```bash
-pip install numpy pandas matplotlib scikit-surprise
+pip install -r requirements_movies.txt
 ```
 
 ### 2. Download the Dataset
