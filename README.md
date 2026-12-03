@@ -1,11 +1,17 @@
 
-# Master's Degree in Applied Artificial Intelligence
+# Applied Artificial Intelligence Portfolio
 
-🌐 **English** | [Español](./README_ES.md)
+[English](README.md) | [Español](README_ES.md)
 
-This repository contains the practical assignments and programming exercises completed during my Master's Degree in Applied Artificial Intelligence at Instituto Europeo de Posgrado (IEP).
+Technical portfolio showcasing projects and practical
+implementations developed during my Master's Degree in
+Applied Artificial Intelligence at Instituto Europeo
+de Posgrado (IEP).
 
-Its purpose is to document my learning journey and demonstrate the practical application of artificial intelligence techniques, data analysis, and Python programming.
+This repository covers Machine Learning, Deep Learning,
+Generative AI, Natural Language Processing, Computer
+Vision, Data Science, Recommendation Systems and
+Time Series Forecasting.
 
 ## Technologies and Tools
 
