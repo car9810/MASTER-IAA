@@ -245,7 +245,7 @@ The results emphasize the importance of selecting an appropriate training strate
 ### 1. Install Dependencies
 
 ```bash
-pip install tensorflow keras jupyter
+pip install -r requirements_image.txt
 ```
 
 ### 2. Prepare the Dataset
