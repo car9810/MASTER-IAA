@@ -13,12 +13,24 @@ Generative AI, Natural Language Processing, Computer
 Vision, Data Science, Recommendation Systems and
 Time Series Forecasting.
 
+
 ## Technologies and Tools
 
-- **Main programming language:** Python
-- **Development environment:** Jupyter Notebooks and Python scripts
-- **Version control:** Git and GitHub
-- **Libraries and frameworks:** To be added
+- **Programming Languages:** Python, SQL (SQLite)
+- **Data Analysis:** Pandas, NumPy, SciPy
+- **Data Visualization:** Matplotlib, Seaborn, Plotly
+- **Machine Learning:** Scikit-learn, MLxtend, Imbalanced-learn
+- **Deep Learning:** TensorFlow, Keras, PyTorch
+- **Explainable AI (XAI):** SHAP, LIME
+- **Computer Vision:** OpenCV, Scikit-image, Pillow, Torchvision
+- **Natural Language Processing:** NLTK, Gensim, Hugging Face Transformers, Sentence Transformers
+- **Recommendation Systems:** Surprise, TensorFlow Recommenders
+- **Time Series Analysis:** Statsmodels
+- **Generative AI and Cloud Services:** Amazon Bedrock, Claude, Boto3
+- **Application Development:** Streamlit
+- **Development Environments:** Jupyter Notebook, Google Colab
+- **Version Control:** Git, GitHub
+
 
 ## Repository Contents
 
