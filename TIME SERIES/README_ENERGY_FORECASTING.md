@@ -197,7 +197,7 @@ Further experimentation is required before drawing definitive conclusions about 
 ### 1. Install Dependencies
 
 ```bash
-pip install pandas numpy matplotlib plotly holidays scikit-learn torch jupyter
+pip install -r requirements_energy.txt
 ```
 
 ### 2. Prepare the Dataset
