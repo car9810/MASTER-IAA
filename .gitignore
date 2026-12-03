@@ -1,0 +1,77 @@
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+!.env.template
+credentials.json
+secrets.json
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Trained machine learning models
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.keras
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+
+# Model checkpoints and training outputs
+checkpoints/
+saved_models/
+model_weights/
+runs/
+wandb/
+lightning_logs/
+
+# Local datasets
+data/raw/
+data/processed/
+datasets/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Python testing and development
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
