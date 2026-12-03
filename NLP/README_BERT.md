@@ -210,7 +210,7 @@ These results are exploratory and should not be interpreted as independent test 
 ### 1. Install Dependencies
 
 ```bash
-pip install pandas numpy torch transformers==4.52.2 jupyter
+pip install -r requirements_bert.txt
 ```
 
 ### 2. Open the Notebook
