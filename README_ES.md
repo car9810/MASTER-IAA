@@ -23,16 +23,18 @@ El objetivo es documentar mi aprendizaje y mostrar la aplicación práctica de d
 - **Entornos de desarrollo:** Jupyter Notebook, Google Colab
 - **Control de versiones:** Git, GitHub
 
+
 ## Proyectos destacados
 
 | Proyecto | Descripción | Tecnologías | Enlace |
 |---|---|---|---|
-| GenAI Marketing Studio | Aplicación web de IA generativa para la generación de imágenes, edición de contenidos, control de versiones y flujos de trabajo colaborativos en marketing. | Streamlit, Amazon Bedrock, Claude, Stable Diffusion, SQLite | [Ver proyecto](./GENERATIVE%20AI/PRACTICA%203%20-%20GEN%20AI/) |
-| Machine Learning explicable | Predicción del precio de viviendas mediante Random Forest con técnicas de interpretabilidad global y local del modelo. | Scikit-learn, SHAP, LIME, Pandas | [Ver proyecto](./MACHINE%20LEARNING/Practica%203%20Machine%20Learning.ipynb) |
-| Sistema de preguntas y respuestas con BERT | Ajuste fino de un modelo BERT preentrenado para la extracción de respuestas a partir de un contexto. | PyTorch, Hugging Face Transformers, BERT | [Ver proyecto](./NLP/Practica_3_NLP.ipynb) |
-| Predicción del consumo energético | Predicción de series temporales mediante redes neuronales LSTM y comparación con modelos de regresión lineal. | PyTorch, Scikit-learn, Pandas, Plotly | [Ver proyecto](./TIME%20SERIES/Practica_3_Time_Series.ipynb) |
-| Sistema de recomendación de películas | Filtrado colaborativo mediante factorización de matrices, SVD y optimización de hiperparámetros. | Surprise, NumPy, Pandas | [Ver proyecto](./RECOMMENDATIONS%20SYSTEMS/practica_2_rs.py) |
-| Clasificación de imágenes con Transfer Learning | Clasificación de imágenes mediante redes neuronales convolucionales, modelos VGG16 preentrenados y técnicas de Fine-Tuning. | TensorFlow, Keras, VGG16 | [Ver proyecto](./DEEP%20LEARNING/Practica_3_Deep_Learning.ipynb) |
+| GenAI Marketing Studio | Aplicación de IA generativa para la creación de contenido de marketing, generación de imágenes y gestión colaborativa de contenidos. | Python, Streamlit, Amazon Bedrock, Claude, Stable Diffusion, SQLite | [Ver proyecto](./GENERATIVE%20AI/PRACTICA%203%20-%20GEN%20AI/README.md) |
+| Explainable Machine Learning | Predicción del precio de viviendas mediante Random Forest con técnicas de interpretabilidad global y local. | Python, Scikit-learn, Pandas, LIME | [Ver proyecto](./MACHINE%20LEARNING/README_XAI.md) |
+| BERT Question Answering | Ajuste fino de un modelo BERT preentrenado para la extracción de respuestas utilizando el dataset SQuAD. | Python, PyTorch, Hugging Face Transformers, BERT | [Ver proyecto](./NLP/README_BERT.md) |
+| Energy Consumption Forecasting | Predicción horaria del consumo eléctrico mediante redes LSTM y comparación con un modelo de regresión lineal. | Python, PyTorch, Scikit-learn, Pandas, Plotly | [Ver proyecto](./TIME%20SERIES/README_ENERGY_FORECASTING.md) |
+| Movie Recommendation System | Filtrado colaborativo, factorización de matrices y optimización de hiperparámetros para la predicción de valoraciones de películas. | Python, NumPy, Surprise, SVD, SGD | [Ver proyecto](./RECOMMENDATIONS%20SYSTEMS/README_MOVIE_RECOMMENDER.md) |
+| Image Classification with Transfer Learning | Comparación de modelos de clasificación de imágenes mediante una CNN propia, Transfer Learning y Fine-Tuning con VGG16. | Python, TensorFlow, Keras, VGG16 | [Ver proyecto](./DEEP%20LEARNING/README_IMAGE_CLASSIFICATION.md) |
+
 
 
 ## Contenido del repositorio
